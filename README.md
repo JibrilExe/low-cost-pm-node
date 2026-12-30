@@ -2,6 +2,8 @@
 
 A small air quality node with a PMS7003 particle sensor, a temperature and humidity sensor and a microphone, in a 3D-printed housing. It logs over USB to a PC.
 
+![The node, front view](hardware/photos/node_front.jpg)
+
 This repository holds the design, code and data behind the EGU27 abstract *Same Label, Different Sensor: Lessons Learned from a Low-Cost Particle Sensor Setup*.
 
 ## What we found
@@ -33,6 +35,8 @@ All comparisons are with the official station in Zwevegem (Belgium), about 4 km 
 | Hub, roof and leg from [hardware/enclosure](hardware/enclosure) | housing, printed in PETG |
 
 ![Wiring](hardware/wiring.svg)
+
+![The node without its roof, with the sensors and wiring](hardware/photos/node_open.jpg)
 
 1. Print the STL files. The SolidWorks files are there if you want to change something.
 2. Wire the sensors as in the diagram. The AHT21B goes on 3.3 V, not 5 V.
