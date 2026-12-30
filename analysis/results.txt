@@ -1,0 +1,27 @@
+1. Unit A, November, against Zwevegem
+   13 points, station 8.6 to 19.0 ug/m3
+   raw / station = 1.87
+   RMSE raw 12.5, corrected 1.5 ug/m3
+
+2. Unit B, 22 to 25 December, against Zwevegem
+   67 h, station 0.9 to 19.0 ug/m3, r = 0.90
+   RMSE raw 2.7, corrected 7.6 ug/m3
+
+3. Particle counts of both units at similar station levels (> 0.3 um per 0.1 L)
+   station 8-12 ug/m3: A 2667 (5 points), B 494 (14 h), ratio 5.4
+   station 12-16 ug/m3: A 4440 (5 points), B 508 (12 h), ratio 8.7
+   station 16-20 ug/m3: A 5225 (3 points), B 635 (12 h), ratio 8.2
+
+4. Unit A with the stopped fan, 10 to 16 December
+   108 h, sensor mean 0.08, station mean 5.3 ug/m3
+   station >= 2 ug/m3: stopped fan max 172, unit B min 289 counts
+   station <  2 ug/m3: stopped fan max 61, unit B min 39 counts
+
+5. Sound, 4 kHz band, hourly medians
+   3 weekdays: mean spread 0.8 dB, night to day swing 28 dB
+   Christmas 06-10 h minus those weekdays: -15.5 dB
+
+6. Rain, 4 kHz minus 1 kHz, 10-minute medians
+   run 2026-12-10_01h17: wet +7.0 (17 windows), dry +1.1 (79), difference +5.9 dB
+   run 2026-12-22_21h52: wet +0.3 (15 windows), dry -5.2 (356), difference +5.5 dB
+   5.3 h of sound during rain

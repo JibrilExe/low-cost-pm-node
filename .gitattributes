@@ -1,0 +1,6 @@
+* text=auto
+*.gz binary
+*.STL binary
+*.SLDPRT binary
+*.SLDASM binary
+*.png binary
