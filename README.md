@@ -32,7 +32,7 @@ All comparisons are with the official station in Zwevegem (Belgium), about 4 km 
 | Plantower PMS7003 | particles |
 | AHT21B | temperature and humidity |
 | M5Stack PDM Unit (SPM1423) | sound level |
-| Hub, roof and leg from [hardware/enclosure](hardware/enclosure) | housing, printed in PETG |
+| Hub, roof, leg and sensor holder from [hardware/enclosure](hardware/enclosure) | housing, printed in PETG |
 
 ![Wiring](hardware/wiring.svg)
 
